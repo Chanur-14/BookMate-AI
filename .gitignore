@@ -1,0 +1,39 @@
+.env
+.venv/
+__pycache__/
+data/chroma/
+credentials.json
+*.pyc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+team.log
+
+# Generated tickets
+*.pdf
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Private booking information
+data/bookings.json
+data/bookings.csv
+
+# Private booking data and database
+data/
